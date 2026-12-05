@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss version="2.0">
+  <channel>
+    <title>PAGASA VISPRSD Advisories</title>
+    <link>https://www.pagasa.dost.gov.ph/regional-forecast/visprsd</link>
+    <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:51 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory #VISPRSD</title>
+      <description><![CDATA[As of today, there is no Heavy Rainfall Warning Issued.]]></description>
+      <category>Rainfall Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 14 #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Advisory No. 14 #VISPRSD<br /> Issued at 06:30 PM 05 December 2026<br /> <br /> Moderate to Heavy rainshowers with lightning and strong winds are expected over #Cebu(Badian, Dalaguete, Cordova, CityOfTalisay, CebuCity, MandaueCity, Consolacion, Minglanilla, Bantayan, SantaFe, Madridejos, SanRemigio), #Aklan(Nabas, Malay, Ibajay), #SouthernLeyte(Sogod, CityOfMaasin), #Leyte(Matalom, Bato, CityOfBaybay, LaPaz, Julita, Tolosa, Tanauan, Tabontabon), #Bohol(Panglao and Loon) within the next 30 minutes to an hour.<br /> <br /> The above conditions are being experienced in #Cebu(LapuLapuCity, Moalboal, Argao, Alcantara, Ronda, Dumanjug, Sibonga, Medellin, Daanbantayan, CityOfBogo), #Bohol(Getafe), #Iloilo(Carles), #Aklan(NewWashington, Kalibo, Numancia), #SouthernLeyte(TomasOppus, Bontoc, Hinunangan, Silago, Libagon, SaintBernard), #Leyte(Macarthur, Mayorga, Dulag and Javier) which may persist within 1 to 2 hours and may affect nearby areas.<br /> <br /> All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 13 #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Advisory No. 13 #VISPRSD<br /> Issued at 05:00 PM 05 December 2026<br /> <br /> Moderate to Heavy rainshowers with lightning and strong winds are being experienced in #Palawan(Rizal) which may persist within 1 to 2 hours and may affect nearby areas.<br /> <br /> All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Watch #VISPRSD<br /> Issued at 10:00 AM 05 December 2026<br /> <br /> Thunderstorm is MORE LIKELY to develop over #Palawan, #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Guimaras, #Iloilo, #Antique, #Capiz, #Aklan, #Leyte, #SouthernLeyte, #Biliran, #EasternSamar, #Samar and #OccidentalMindoro within 12 hours.<br /> <br /> All are advised to continue monitoring for updates.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Special Forecast: Candijay, BoholIssued at: 05:00 AM, 5 December, 2026Valid until: 05:00 AM, 6 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Candijay_Bohol_12052026_1796416326.pdf</link>
+      <description><![CDATA[Issued at: 05:00 AM, 5 December, 2026<br />Valid until: 05:00 AM, 6 December, 2026]]></description>
+      <category>Special Forecast</category>
+    </item>
+    <item>
+      <title>Special Forecast: Mt. KanlaonIssued at: 05:00 AM, 5 December, 2026Valid until: 05:00 AM, 6 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12052026_1796416302.pdf</link>
+      <description><![CDATA[Issued at: 05:00 AM, 5 December, 2026<br />Valid until: 05:00 AM, 6 December, 2026]]></description>
+      <category>Special Forecast</category>
+    </item>
+  </channel>
+</rss>
