@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss version="2.0">
+  <channel>
+    <title>PAGASA VISPRSD Advisories</title>
+    <link>https://www.pagasa.dost.gov.ph/regional-forecast/visprsd</link>
+    <description>Aggregated rainfall, thunderstorm, and special forecasts from PAGASA VISPRSD</description>
+    <lastBuildDate>Sat, 19 Dec 2026 14:00:32 +0000</lastBuildDate>
+    <item>
+      <title>Rainfall Advisory #VISPRSD</title>
+      <description><![CDATA[As of today, there is no Heavy Rainfall Warning Issued.]]></description>
+      <category>Rainfall Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Information #VISPRSD<br /> Issued at 10:00 PM 19 December 2026<br /> <br /> Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Palawan and #OccidentalMindoro within 12 hours.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Watch #VISPRSD<br /> Issued at 10:00 PM 19 December 2026<br /> <br /> Thunderstorm is MORE LIKELY to develop over #Leyte, #SouthernLeyte, #EasternSamar, #Samar, #Biliran, #Capiz and #Aklan within 12 hours.<br /> <br /> All are advised to continue monitoring for updates.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 10 #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Advisory No. 10 #VISPRSD<br /> Issued at 09:27 PM 19 December 2026<br /> <br /> Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Antique(Culasi, Pandan), #Aklan(Ibajay), #Capiz(Tapaz), #Iloilo(CityOfPassi, SanEnrique, Banate, Calinog, BarotacNuevo, Dumangas, Anilao), #NegrosOccidental(SilayCity) and #Guimaras(Buenavista) within the next 30 minutes to an hour.<br /> <br /> The above conditions are being experienced in #Iloilo(BarotacViejo, Lemery, SanRafael, Bingawan, Carles, Balasan, SanDionisio, Estancia, Sara, Ajuy, Concepcion, Batad), #Capiz(Cuartero, Dumarao, Dumalag, Jamindan, SapiAn, Mambusao, Sigma, Dao, Panitan, Ivisan, RoxasCity, Pilar, MaAyon, Pontevedra, Panay, PresidentRoxas), #Aklan(Libacao, Madalag, Tangalan, Malinao, Makato, Numancia, Lezo, Kalibo, Banga, Balete, Batan, NewWashington, Altavas), #Antique(Sebaste) and #NegrosOccidental(EnriqueB.Magalona) which may persist within 1 to 2 hours and may affect nearby areas.<br /> <br /> All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory No. 9 #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Advisory No. 9 #VISPRSD<br /> Issued at 07:55 PM 19 December 2026<br /> <br /> Light to Moderate with occasionally Heavy rainshowers with lightning and strong winds are expected over #Capiz(PresidentRoxas, Pilar, Pontevedra, Panay), #Iloilo(Carles, Balasan, Estancia, Batad, SanDionisio, Sara), #Aklan(Numancia, Makato, Tangalan, Ibajay, Nabas, Kalibo, NewWashington, Lezo), #Cebu(LapuLapuCity), #Bohol(Batuan, Sagbayan), #SouthernLeyte(Sogod), #Leyte(Inopacan, Hindang, Hilongos), #EasternSamar(Llorente, Balangiga, Giporlos, Guiuan), #Samar(Pinabacdao and Villareal) within the next 30 minutes to an hour.<br /> <br /> The above conditions are being experienced in #Bohol(Carmen, SierraBullones, Dagohoy, Danao), #Leyte(CityOfBaybay, Javier, Abuyog, Mahaplag), #EasternSamar(Mercedes, Salcedo, Quinapondan, GeneralMacarthur, Hernani), #Samar(SanSebastian, Calbiga and Basey) which may persist within 1 to 2 hours and may affect nearby areas.<br /> <br /> All are advised to take precautionary measures against the impacts associated with these hazards which include flash floods and landslides. Keep monitoring for updates.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Information #VISPRSD<br /> Issued at 10:00 AM 19 December 2026<br /> <br /> Thunderstorm is LESS LIKELY to develop over #Cebu, #Bohol, #Siquijor, #NegrosOriental, #NegrosOccidental, #Iloilo, #Guimaras, #Antique, #Capiz, #Aklan, #Palawan and #OccidentalMindoro within 12 hours.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Thunderstorm Advisory #VISPRSD</title>
+      <description><![CDATA[Thunderstorm Watch #VISPRSD<br /> Issued at 10:00 AM 19 December 2026<br /> <br /> Thunderstorm is MORE LIKELY to develop over #Leyte, #SouthernLeyte, #EasternSamar, #Samar and #Biliran within 12 hours.<br /> <br /> All are advised to continue monitoring for updates.]]></description>
+      <category>Thunderstorm Advisory</category>
+    </item>
+    <item>
+      <title>Special Forecast: Paskuhan sa Kapitolyo 2026, PalawanIssued at: 05:00 AM, 19 December, 2026Valid until: 05:00 AM, 20 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Palawan_12119026_1797628171.pdf</link>
+      <description><![CDATA[Issued at: 05:00 AM, 19 December, 2026<br />Valid until: 05:00 AM, 20 December, 2026]]></description>
+      <category>Special Forecast</category>
+    </item>
+    <item>
+      <title>Special Forecast: Regional Scout Jamboree 2026, Bacolod CityIssued at: 05:00 AM, 19 December, 2026Valid until: 05:00 AM, 20 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Bacolod City_NegOcc_ WV Regional Scout Jamboree_12192026_1797628157.pdf</link>
+      <description><![CDATA[Issued at: 05:00 AM, 19 December, 2026<br />Valid until: 05:00 AM, 20 December, 2026]]></description>
+      <category>Special Forecast</category>
+    </item>
+    <item>
+      <title>Special Forecast: IMT Deployment, Sipalay CityIssued at: 05:00 AM, 19 December, 2026Valid until: 05:00 AM, 20 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_Sipalay_NegOcc_12192026_1797628141.pdf</link>
+      <description><![CDATA[Issued at: 05:00 AM, 19 December, 2026<br />Valid until: 05:00 AM, 20 December, 2026]]></description>
+      <category>Special Forecast</category>
+    </item>
+    <item>
+      <title>Special Forecast: Mt. KanlaonIssued at: 05:00 AM, 19 December, 2026Valid until: 05:00 AM, 20 December, 2026</title>
+      <link>https://d3l5rdm090s0mj.cloudfront.net/public-files/prsd-cms/visayas/special-forecasts/SWF_KANLAON_NegOcc_12192026_1797628121.pdf</link>
+      <description><![CDATA[Issued at: 05:00 AM, 19 December, 2026<br />Valid until: 05:00 AM, 20 December, 2026]]></description>
+      <category>Special Forecast</category>
+    </item>
+  </channel>
+</rss>
